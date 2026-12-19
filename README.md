@@ -1,3 +1,4 @@
+
 <h1 align="center">Samyak Narnaware</h1>
 <h3 align="center">Software Engineer · Smart Contract Engineer · Mumbai, India</h3>
 
@@ -8,9 +9,7 @@
 </p>
 
 <p align="center">
-Software Engineer working in Go, python, java and PostgreSQL, with a second track in EVM exploit research
-and secure protocol development. I like layered code, small interfaces, and tests that
-run without a live database.
+Software Engineer working with Go, Python, Java, and PostgreSQL, with a second track in EVM exploit research and secure protocol development. I enjoy building layered systems, designing small interfaces, and writing tests that run independently of external dependencies.
 </p>
 
 ---
@@ -19,44 +18,76 @@ run without a live database.
 
 | Project | Description | Stack |
 |---|---|---|
-| **[Job Application Tracker](https://github.com/Sammmmx/<your-repo-name>)** | REST API for tracking job applications. Layered handler → service → repository design, versioned SQL migrations, filtering, request validation, unit tests with a fake repository, and GitHub Actions CI | Go · PostgreSQL · GitHub Actions |
-| **Go REST API Practice** | HTTP handlers and routing for user CRUD, JSON request/response handling, path-parameter parsing, and PostgreSQL integration | Go · PostgreSQL |
+| **[Job Application Tracker](https://github.com/Sammmmx/<your-repo-name>)** | REST API for managing job applications with CRUD operations, filtering, pagination, validation, and structured JSON error handling. Uses a layered handler → service → repository architecture, parameterized SQL queries, versioned migrations, and PostgreSQL integration tests. | Go · PostgreSQL · Docker · GitHub Actions |
+| **Go REST API Practice** | HTTP handlers and routing for user CRUD, JSON request/response handling, path-parameter parsing, and PostgreSQL integration. | Go · PostgreSQL |
 
-- **How I build backends** — keep each layer responsible for one thing, let the repository
-  own all SQL, and test the service and handler layers against a fake so tests stay fast.
+**Job Application Tracker highlights:**
+- CRUD operations, including PUT and PATCH.
+- Filtering by company, role, status, job type, and date range.
+- Pagination and database query optimization.
+- Input validation, parameterized SQL, and request size limits.
+- Middleware for logging, panic recovery, and graceful shutdown.
+- Versioned database migrations and Docker Compose setup.
+- Unit tests, HTTP handler tests, and PostgreSQL integration tests, with approximately 90% test coverage.
+- GitHub Actions CI pipeline with formatting, vetting, building, tests, and race detection.
+
+**How I build backends:** Keep each layer responsible for one thing, let the repository own SQL, and use interfaces and fake repositories to test business logic without requiring a live database.
 
 ---
 
 ## Security Research
 
-- Exploited 30+ Ethernaut levels — multi-contract attack chains covering Reentrancy,
-  Storage Collision, Delegatecall, TX Origin Phishing, and more. Each level documented
-  with root-cause analysis and exploit contracts.
+- Exploited 30+ Ethernaut levels — multi-contract attack chains covering Reentrancy, Storage Collision, Delegatecall, TX Origin Phishing, and more. Each level documented with root-cause analysis and exploit contracts.  
   → [Ethernaut-Exploits](https://github.com/Sammmmx/Ethernaut-Exploits)
 
-- Contributed production-grade contracts to w3-kit/contracts — open-source EVM template
-  library with Slither analysis and 60+ unit tests.
+- Participated in the **Aave Labs v4 Open Bounty** on Sherlock, exploring smart contract security vulnerabilities.
+
+- Contributed production-grade contracts to **w3-kit/contracts** — an open-source EVM template library with Slither static analysis and 60+ unit tests.
 
 ---
 
 ## Smart Contract Engineering
 
 | Project | Description | Tests |
-|---|---|---|
-| **MultiSig Wallet** | M-of-N consensus protocol, 5 transaction types, strict access controls | 61 |
-| **Nexus Auctions** | Decentralized auction protocol with front-running prevention | 42 |
-| **Artemis Staking** | ERC-20 staking with invariant testing and secure reward accounting | 39 |
-| **Subscription Protocol** | Recurring merchant payments with pause/resume and auto-renewal | — |
+|---|---|---:|
+| **MultiSig Wallet** | M-of-N consensus protocol, 5 transaction types, strict access controls. | 61 |
+| **Nexus Auctions** | Decentralized auction protocol with front-running prevention. | 42 |
+| **Artemis Staking** | ERC-20 staking with invariant testing and secure reward accounting. | 39 |
+| **Subscription Protocol** | Recurring merchant payments with pause/resume and auto-renewal. | — |
+
+**140+ tests** across MultiSig Wallet, Nexus Auctions, and Artemis Staking.
+
+---
+
+## Python Development
+
+### Bank Account System
+
+An object-oriented banking system demonstrating inheritance, abstraction, polymorphism, and composition.
+
+- Abstract Account base class with SavingsAccount and CheckingAccount implementations.
+- Interest calculation, withdrawal limits, overdraft limits, and monthly fees.
+- Decimal-based monetary calculations with precision validation and rounding.
+- Atomic transfers with all-or-nothing behavior.
+- Custom exception hierarchy for banking errors.
+- Encapsulated balances and transaction statements.
+- Composition using Bank, Customer, Account, and Transaction classes.
 
 ---
 
 ## Blockchain & Cairo Development
 
-- **Rust Execution Layer** — PoW blockchain from scratch. Merkle/State roots,
-  Ed25519 signatures, difficulty adjustment, mempool, transaction pipeline.
+- **Rust Execution Layer** — PoW blockchain from scratch. Merkle/State roots, Ed25519 signatures, difficulty adjustment, mempool, and transaction pipeline.
 
-- **Cairo/Starknet** — Implementing contract primitives progressing towards
-  Starknet testnet deployment.
+- **Cairo/Starknet** — Implementing contract primitives, progressing towards Starknet testnet deployment.
+
+---
+
+## AI & Development Tools
+
+- **AI-assisted development:** Google Antigravity, Cursor, GitHub Copilot, and Claude Code.
+- **LLM tools:** ChatGPT, Claude, and Gemini.
+- **Integration:** Working with LLM APIs from code and applying prompt engineering techniques to development workflows.
 
 ---
 
@@ -78,6 +109,7 @@ run without a live database.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 </p>
 
@@ -85,7 +117,9 @@ run without a live database.
 
 ## Currently
 
-- 🔧 Extending the Job Application Tracker with more endpoints and better test coverage
+- 🔧 Extending the Job Application Tracker with more endpoints and better test coverage.
+- 🧪 Improving backend testing practices, including HTTP handler and integration testing.
+- 🔍 Exploring smart contract security and vulnerability research.
 
 ---
 
@@ -120,5 +154,5 @@ run without a live database.
 </p>
 
 <p align="center">
-Open to Go backend internships and junior roles, and to smart contract security internships.
+Open to Go backend internships and junior software engineering roles, as well as smart contract security opportunities.
 </p>
