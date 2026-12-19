@@ -1,5 +1,5 @@
 <h1 align="center">Samyak Narnaware</h1>
-<h3 align="center">Go Backend Developer · Smart Contract Engineer · Mumbai, India</h3>
+<h3 align="center">Software Engineer · Smart Contract Engineer · Mumbai, India</h3>
 
 <p align="center">
   <a href="https://github.com/Sammmmx">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-Backend developer working in Go and PostgreSQL, with a second track in EVM exploit research
+Software Engineer working in Go, python, java and PostgreSQL, with a second track in EVM exploit research
 and secure protocol development. I like layered code, small interfaces, and tests that
 run without a live database.
 </p>
